@@ -1,0 +1,25 @@
+.login{
+    height: 100vh;
+}
+
+.login-divide{
+
+    display: flex;
+    height: 100%;
+    
+    
+
+}
+.left{
+    width: 50%;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 50%;
+    padding: 10px;
+    height: 100%;
+    border: 1px solid black;
+}

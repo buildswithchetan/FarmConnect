@@ -1,0 +1,133 @@
+.landingpage{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.center{
+    position: relative;
+    height: 325px;
+}
+
+.center .image{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.image-text{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    color: white;
+    
+}
+.image-text span{
+
+    color: rgb(9, 239, 9);
+}
+.bb{
+    position: absolute;
+    background-color: red;
+    height: 100%;
+    width: 50%;
+    top: 0%;
+    background-color: rgba(3, 41, 3, 0.026) ;
+
+}
+.image-text button{
+
+    background-color: green;
+    padding: 10px;
+    width: fit-content;
+    border-radius: 15px;
+    border: none;
+    color: white;
+}
+
+.bottom{
+
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 45px;
+}
+.f1{
+   display: flex;
+   justify-content: space-evenly;
+}
+.f1 h4{
+    color: rgb(20, 58, 20);
+}
+
+.f1 p{
+    font-size: 12px;
+    color: rgb(109, 115, 120);
+    margin-top: 5px;
+}
+
+.f2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.f2 p{
+    font-size: 12px;
+    color: brown;
+}
+
+.f3{
+    display: flex;
+    justify-content: space-evenly;
+}
+.why-choose{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.why-choose h6{
+    color: rgb(11, 186, 11);
+}
+.why-choose span{
+    color: green;
+}
+.why-choose h5{
+    font-size: 3vw;
+}
+
+.f3 h3{
+    color: rgb(20, 58, 20);
+}
+.f3 p{
+     color: rgb(109, 115, 120);
+     font-size: 12px;
+}
+
+.bottom-2{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 5px;
+    height: 10vh;
+    background-color: green;
+    color: white;
+}
+.logo p{
+    font-size: 13px;
+    font-weight: 500;
+    color: rgb(233, 218, 198);
+}
+.nav{
+    display: flex;
+    gap: 2vw;
+}
+.nav a{
+    text-decoration: none;
+    color: white;
+}

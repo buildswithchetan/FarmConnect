@@ -1,0 +1,52 @@
+.maintask{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+}
+.m1{
+    height: 100vh;
+    width: 30vw;
+}
+.task{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+   gap: 10vh;
+   padding: 7px;
+   
+}
+.task input{
+    padding: 5px;
+    width: 25vw;
+}
+.task option{
+    width: 25vw;
+}
+.task select{
+    padding: 5px;
+  width: 25vw;
+  border-radius: 5px;
+}
+.list{
+    display: flex;
+    gap: 5vw;
+}
+.area{
+    display: flex;
+    gap: 10vw;
+}
+.eqip option{
+    width: 50vw;
+}
+.equpment select{
+    padding: 5px;
+    margin-top: 10px;
+    width: 50vw;
+}
+.task button{
+    padding: 8px;
+    background-color: green;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}

@@ -1,0 +1,61 @@
+.rightsidedashboard{
+    
+    height: 100vh;
+    width: 70vw;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+}
+.dash-status{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.active{
+    
+    height: 70px;
+    width:15vw;
+    border: 1px solid rgb(203, 179, 179);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    
+}
+.active h3{
+    font-size: 12px;
+}
+.active .icon{
+    margin: 5px;
+    height: 25px;
+    width: 25px;
+    background-color: red;
+    border-radius: 50%;
+}
+.tt{
+    color: green;
+}
+.booking{
+    color: rgb(171, 182, 182);
+}
+.conformed{
+    color: green;
+}
+.pending{
+    color: orange;
+}
+table{
+
+    border: 1px solid rgb(225, 218, 218);
+}
+td {
+    padding: 8px;
+    border-top: 1px solid red;
+    text-align: center;
+    
+}
+th{
+    background-color: rgb(241, 248, 248);
+    padding: 8px;
+}

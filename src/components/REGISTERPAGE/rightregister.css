@@ -1,0 +1,36 @@
+.rightregister{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30%;
+    gap: 5vh;
+}
+.rightregister input{
+    padding: 10px;
+   width: 80%;
+   border-radius: 10px;
+   border: 1px solid wheat;
+   margin-top: 15px;
+   margin: 10px;
+}
+.m6{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.m6 button{
+    background-color: green;
+    width: 80%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(226, 217, 199);
+    color: white;
+}
+.m2{
+    margin-top: 40px;
+}
+form{
+    margin-top: 30px;
+}

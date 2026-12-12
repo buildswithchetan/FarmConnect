@@ -1,0 +1,46 @@
+.header{
+    height: 7vh;
+    width: 100%;
+   
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+.h-left h3{
+    color:green;
+}
+.h-right{
+
+    display: flex;
+    gap: 40px;
+
+}
+.h-r-1{
+
+    display: flex;
+    gap: 2vw;
+}
+.h-r-1 a{
+    text-decoration: none;
+    color: black;
+   
+}
+.h-r-2{
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+}
+.h-r-2 button{
+     
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.reg{
+    background-color: green;
+    color: white;
+    
+}

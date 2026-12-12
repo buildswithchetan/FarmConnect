@@ -1,0 +1,32 @@
+.rightside{
+
+     height: 100vh;
+    width: 75vw;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+}
+.box{
+    display: flex;
+    gap: 5vw;
+    padding: 10px;
+    margin: 10px;
+}
+.b-1{
+
+     height: 70px;
+    width:15vw;
+    border: 1px solid rgb(203, 179, 179);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.icon{
+
+     margin: 5px;
+    height: 25px;
+    width: 25px;
+    background-color: red;
+    border-radius: 50%;
+}
