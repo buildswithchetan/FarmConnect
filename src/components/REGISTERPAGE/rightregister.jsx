@@ -10,7 +10,7 @@ function Rightregister(){
     name:" ",
     mobile:"",
     email:"",
-    password:"",
+    password:""
     
   })
   const [role,setrole]=useState("farmer")
@@ -132,9 +132,7 @@ function RegisterUser(e){
                 <h3>password</h3>
                 <input type="password" placeholder=" enter a password" name='password' onChange={inputprocess} value={user.password} />
               </div>
- <button onClick={()=>{
-       storedata()
- }}>store</button>
+
               <div className="m6">
                 <button type='submit'>Register</button>
              
