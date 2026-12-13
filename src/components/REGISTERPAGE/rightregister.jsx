@@ -2,7 +2,7 @@
 import './rightregister.css'
 import React from 'react'
 import { useState } from 'react'
-import axios from 'axios'
+
 
 function Rightregister(){
 
@@ -76,23 +76,7 @@ function RegisterUser(e){
  
    
     
-      
-
-     
-   
-  }
-  const storedata =  async ()=>{
-               
-       const postdata = await axios({
-
-         url :'https://6ae0b75dbe3bc8fead97ccf8.mockapi.io/users',
-         method:'post',
-         data:user,
-       
-
-         
-     })
-
+  
       
 
      }
