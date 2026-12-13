@@ -7,7 +7,7 @@ import Register from "./components/REGISTERPAGE/registerpage";
 import Mainlanding from "./components/LANDINGPAGE/mainLanding";
 import Header from "./components/HEADER/header";
 import FarmerDashbord from "./components/FARMERDASHBORD/fdashbord";
-import { Route, Routes } from "react-router-dom";
+
 import ProviderDashbord from "./components/provider/providerDashbord/providerDashbord";
 
 function App(){
