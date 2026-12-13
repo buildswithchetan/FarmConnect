@@ -4,22 +4,19 @@
 
 .login-divide{
 
-    display: flex;
-    height: 100%;
+   display: flex;
+   gap: 10vw;
     
     
 
 }
 .left{
-    width: 50%;
+   width: 50vw;
 }
 .right{
+
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-    width: 50%;
-    padding: 10px;
-    height: 100%;
-    border: 1px solid black;
+    width: 50vh;
+   
+
 }

@@ -18,7 +18,8 @@
     gap: 10px;
 }
 .l1 p{
-    font-size: 12px;
+    font-size: 2vw;
+    color: orangered;
 }
 .l2{
    
@@ -26,9 +27,9 @@
 }
 .l2 img{
     
-    height: 250px;
-    width: 100px;
-    background-color: red;
+    height: 50vh;
+    width: 50vw;
+    
     border-radius: 50%;
     padding: 10px;
 }
@@ -37,5 +38,7 @@
 .l3 h3{
     
     align-items: center;
-    color: green;
+    color:white;
+    background-color: green;
+    padding: 0.5vw;
 }

@@ -1,6 +1,10 @@
 import './leftsideDashboard.css'
 import Task from './Create task/Task'
 import { useState } from 'react'
+import  farmer from '../../assets/farmer3.jpg'
+import farm from '../../assets/farmer.jpg'
+
+
 
 function LeftsideDashboard(props){
     console.log(props)
@@ -24,7 +28,9 @@ function LeftsideDashboard(props){
 
                     <div className="f-name">
 
-                        <div className="f-photo"></div>
+                        <div className="f-photo">
+                            <img src={farmer} alt="" />
+                        </div>
 
                         <div className="name">
                             <h4>Welcome </h4>
@@ -34,17 +40,23 @@ function LeftsideDashboard(props){
                         </div>
                     </div>
 
-                    <div className="f-option">
+                    <div className="fl-option">
 
                         <button className="dd" onClick={props.onDashbord}>Dashboard</button>
                         <button onClick={props.onTask}>Create task</button>
                         <button onClick={props.onMatching}>Find Equipment</button>
-                        <button>Logout</button>
+                        <button onClick={props.onLogout}>Logout</button>
+
+                        
+                    <div className="f-right">
+                    <img src={farm} alt="" />
+                </div>
+
 
                     </div>
 
                 </div>
-                <div className="f-right"></div>
+                
             </div>
         </div>
 

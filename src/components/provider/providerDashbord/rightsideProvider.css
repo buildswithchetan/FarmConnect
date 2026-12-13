@@ -30,3 +30,15 @@
     background-color: red;
     border-radius: 50%;
 }
+.top{
+    padding: 2vw;
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+.top h4{
+    color: orangered;
+}
+.top p{
+    font-style: italic;
+}

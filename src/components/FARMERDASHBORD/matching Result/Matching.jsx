@@ -63,6 +63,8 @@ function Matching(){
                     return <div className="e-contain" id={index}>
 
                         <h1>{el.equipment}- <span>{el.brand}</span></h1>
+                        <p>Name : {el.name}</p>
+                        <p>Mobile : {el.mobile}</p>
                         <p> location : {el.location}</p>
                         <p>capicity : 5 acreDay</p>
                         <p>Rent <span>{el.charges}</span></p>

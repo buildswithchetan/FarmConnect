@@ -3,6 +3,7 @@ import './leftsideProvider.css'
 
 function LeftsideProvider(props){
 
+const data = JSON.parse(localStorage.getItem("loggedinuser"))
 console.log(props)
 
 
@@ -28,7 +29,7 @@ console.log(props)
 
                         <div className="name">
                             <h4>Welcome </h4>
-                            <h3>chetan</h3>
+                            <h3>{data.name}</h3>
 
 
                         </div>
@@ -38,8 +39,8 @@ console.log(props)
 
                         <button className="dd" onClick={props.onDashbord}>Dashboard</button>
                         <button  onClick={props.oncreate}>Add Equipment</button>
-                        <button >Avalibility</button>
-                        <button>Booking Request</button>
+                       
+                        <button onClick={props.onBooking}>Booking Request</button>
                         <button onClick={props.onLogout}>Logout</button>
 
                     </div>

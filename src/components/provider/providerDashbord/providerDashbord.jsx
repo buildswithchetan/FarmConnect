@@ -4,15 +4,17 @@ import Rightsideprovider from './rightsideProvider'
 import AddEquipment from '../addEquipment/addequipment'
 import './provider.css'
 import { useState } from 'react'
+import Booking from '../booking/Booking'
 function ProviderDashbord({setActive}){
 
 const [display, setdisplay]=useState("Dashbord")
 
-function logout(){
+if(display === "logout"){
 
     localStorage.removeItem("loggedinuser")
-
     setActive("login")
+
+    
 }
 
     return(
@@ -21,13 +23,15 @@ function logout(){
             
              oncreate={()=>setdisplay("add")}
              onDashbord = {()=>setdisplay("dashbord")}
-             onLogout ={logout}
+             onLogout ={()=>setdisplay("logout")}
+             onBooking = {()=>setdisplay("booking")}
             
             
             />
             {display === "add" && <AddEquipment/>}
             {display === "dashbord" && <Rightsideprovider/>}
-            
+            {display === "booking" &&  <Booking/>}
+         
         </div>
     )
 }

@@ -1,5 +1,6 @@
 import './leftside.css'
 import Rea from '../../assets/react.svg'
+import farmer from '../../assets/farmer3.jpg'
 
 function Leftside (){
 
@@ -12,7 +13,7 @@ function Leftside (){
                      <p>Smart Farming Better Tomorrow</p>
                      </div>
                      <div className="l2">
-                          <img src={Rea} alt="" />
+                          <img src={farmer} alt="" />
                      </div>
                      <div className="l3">
                         <h3>Your Farming Needs our properity</h3>

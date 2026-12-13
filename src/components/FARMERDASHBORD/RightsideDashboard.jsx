@@ -1,5 +1,6 @@
 
 import './rightsidedashboard.css'
+import  farmer from '../../assets/farmer3.jpg'
 
 function RightsideDashboard(props){
     console.log(props)
@@ -9,11 +10,18 @@ function RightsideDashboard(props){
     return(
 
         <div className="rightsidedashboard">
+               <div className="dd">
+               <img src={farmer} alt="" />
+               <h3>Farmer Dashboard</h3>
+                <h4>welcome to your Farming Hub </h4>
+                </div>
+                
 
             <div className="dash-name">
 
-                <h3>Farmer Dashboard</h3>
-                <h4>{}</h4>
+               
+                <h5>"Smart farming starts with the Right support ".</h5>
+                <p>Find the equipment you need , connect with trusted service providers , and manage your farming requirements in one place . FarmConnect makes it eaiser to find in right support for your agricultural work</p>
                 
             </div>
 
@@ -54,6 +62,8 @@ function RightsideDashboard(props){
 
         <h3>Recent Task</h3>
        
+        
+      <div className="img">
       
     {data.length > 0 ?
          
@@ -98,7 +108,11 @@ function RightsideDashboard(props){
           :<p>abhi data nahi hai</p>
             }
         </div>
+
+        </div>
+         
     )
+
 }
 
 export default RightsideDashboard

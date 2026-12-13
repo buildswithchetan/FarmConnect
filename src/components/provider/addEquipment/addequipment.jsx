@@ -3,6 +3,7 @@ import './addeqipment.css'
 
 
 function AddEquipment(){
+    const user = JSON.parse(localStorage.getItem("loggedinuser"))
 
     const [providerData, setproviderData] = useState({
         equipment :"",
@@ -11,7 +12,9 @@ function AddEquipment(){
         chargesType : "",
         location :"",
         availabilty:"",
-        date :""
+        date :"",
+        name : user.name,
+        mobile:user.mobile
 
     })
     const equipment = ['Tractor','Rotavator','Harvestor','JCB','Tractor Trolly']

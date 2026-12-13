@@ -56,12 +56,18 @@ console.log(user)
         <div className="login">
             <Header/>
             <div className="login-divide">
+
+                <div className="left">
                 
                <Leftside/>
+               </div>
+               <div className="right">
                <Rightside setuser={setuser}
                  setRole={setRole}
                 
                 />
+
+                </div>
                   
                
             </div>
