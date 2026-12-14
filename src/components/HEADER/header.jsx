@@ -2,9 +2,11 @@
 
 
 import React from "react";
+
 import './header.css'
 import Login from "../loginpage/login";
 import { usemycontext } from "../context api/Mycontext";
+
 
 
 
@@ -12,6 +14,8 @@ function Header({setActive}){
 
   console.log(setActive)
 
+  
+     
   
 
 
@@ -32,6 +36,7 @@ function Header({setActive}){
            <div className="h-r-2">
             <button onClick={()=>setActive("login")}>Login</button>
             <button  className="reg" onClick={()=>setActive("register")}>Register</button>
+
            </div>
         </div>
     </div>

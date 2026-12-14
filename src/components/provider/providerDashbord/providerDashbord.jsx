@@ -5,13 +5,16 @@ import AddEquipment from '../addEquipment/addequipment'
 import './provider.css'
 import { useState } from 'react'
 import Booking from '../booking/Booking'
-function ProviderDashbord({setActive}){
+function ProviderDashbord({setActive,user} ){
+
+    console.log(user)
 
 const [display, setdisplay]=useState("Dashbord")
 
 if(display === "logout"){
 
     localStorage.removeItem("loggedinuser")
+    localStorage.removeItem("newptask")
     setActive("login")
 
     
@@ -29,7 +32,7 @@ if(display === "logout"){
             
             />
             {display === "add" && <AddEquipment/>}
-            {display === "dashbord" && <Rightsideprovider/>}
+            {display === "dashbord" && <Rightsideprovider user={user}/>}
             {display === "booking" &&  <Booking/>}
          
         </div>

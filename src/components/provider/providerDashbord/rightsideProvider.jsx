@@ -1,9 +1,20 @@
 
+import { useState } from 'react'
 import './rightsideProvider.css'
 
-function Rightsideprovider(){
+function Rightsideprovider(props){
+    console.log("props = ",props)
 
 const ptask = JSON.parse(localStorage.getItem("pTask")) || []
+console.log(ptask)
+
+
+const newptask = ptask.filter((el) => {
+  return el.name === props.user.name && el.number === props.user.number
+})
+localStorage.setItem("newptask",JSON.stringify(newptask))
+console.log(newptask)
+
 
     return(
         <div className="rightside">
@@ -19,45 +30,15 @@ const ptask = JSON.parse(localStorage.getItem("pTask")) || []
                     <div className="icon"></div>
                     <div className="tool">
                     <h4 className='tt'>My Equipment</h4>
-                    <h2>{ptask.length}</h2>
+                    <h2>{newptask.length}</h2>
                     </div>
 
                 </div>
-                <div className="b-1">
-
-                    <div className="icon"></div>
-                    <div className="tool">
-                    <h4 className='tt'>pending Request</h4>
-                    <h2>2</h2>
-
-                    </div>
-
-                </div>
-
-                <div className="b-1">
-
-                    <div className="icon"></div>
-                    <div className="tool">
-                    <h4 className='tt'>conformed booking</h4>
-                    <h2>2</h2>
-
-                    </div>
-
-                </div>
-
-                <div className="b-1">
-
-                    <div className="icon"></div>
-                    <div className="tool">
-                    <h4 className='tt'>total earning</h4>
-                    <h2>2</h2>
-                    </div>
-
-                </div>
+                
             </div>
 
             <h4>provider equipment list </h4>
-            {ptask.length > 0 ?
+            {newptask.length > 0 ?
 
             <table>
                 <tr>
@@ -68,7 +49,7 @@ const ptask = JSON.parse(localStorage.getItem("pTask")) || []
                     <th>Date</th>
                 </tr>
 
-                {ptask.map((e)=>{
+                {newptask.map((e)=>{
                     return(
                      <>
                      <tr>

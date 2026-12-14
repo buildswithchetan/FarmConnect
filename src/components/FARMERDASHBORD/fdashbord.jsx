@@ -15,6 +15,7 @@ function FarmerDashbord(props){
     if(showtask === "logout"){
 
         localStorage.removeItem("loggedinuser")
+        localStorage.removeItem("newdata")
     }
     
     return(

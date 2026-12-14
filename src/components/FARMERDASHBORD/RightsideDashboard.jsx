@@ -1,12 +1,21 @@
 
 import './rightsidedashboard.css'
 import  farmer from '../../assets/farmer3.jpg'
+import Matching from './matching Result/Matching'
 
 function RightsideDashboard(props){
     console.log(props)
 
     let data = JSON.parse(localStorage.getItem("tasks")) || []
     console.log(data)
+
+    let newdata = data.filter((el)=>{
+        console.log(el)
+       return el.name === props.data.user.name && el.mobile === props.data.user.mobile
+    })
+    localStorage.setItem("newdata", JSON.stringify(newdata))
+
+    console.log(newdata)
     return(
 
         <div className="rightsidedashboard">
@@ -65,7 +74,7 @@ function RightsideDashboard(props){
         
       <div className="img">
       
-    {data.length > 0 ?
+    {newdata.length > 0 ?
          
      
 
@@ -85,7 +94,7 @@ function RightsideDashboard(props){
 
          
             
-             {data.map((e)=>{
+             {newdata.map((e)=>{
   
                    return(
                     <>
@@ -108,6 +117,7 @@ function RightsideDashboard(props){
           :<p>abhi data nahi hai</p>
             }
         </div>
+        
 
         </div>
          

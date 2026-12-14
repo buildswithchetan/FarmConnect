@@ -62,11 +62,27 @@ console.log(data)
         
         <div className="data">
              <h3>abhi data nahi hai</h3>
-             <h3>Farmer Name : chetan patil</h3>
-             <h4>mobile number : 9699473328</h4>
-             <h4>equipment : tractor </h4>
-             <h4>crop</h4>
-             <h4>location : </h4>
+       
+            <h4>Sample of data table</h4>
+              <table>
+            <tr>
+            <th>Farmer name </th>
+            <th>Mobile number</th>
+            <th> Equipment</th>
+            <th>Crop</th>
+            <th>Location</th>
+            <th>Area</th>
+
+            </tr>
+            <tr>
+                <td>chetan patil</td>
+                <td>9699473328</td>
+                <td>tractor </td>
+                <td>Banana</td>
+                <td>purnad</td>
+                <td>3</td>
+            </tr>
+            </table>
         </div>
     
     }

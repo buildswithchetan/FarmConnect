@@ -1,6 +1,7 @@
 .eq{
 
     display: flex;
+    flex-wrap: wrap;
     gap: 2vw;
     align-items: center;
 }
@@ -51,4 +52,12 @@
     width: 25px;
     background-color: red;
     border-radius: 50%;
+}
+.nodata{
+    text-align: center;
+    margin-top: 2vh;
+    background-color: orangered;
+    padding: 0.5vw;
+    color: white;
+    border-radius: 5px;
 }

@@ -30,3 +30,11 @@ td{
     color: white;
     background-color: rgb(206, 9, 9);
 }
+.data h3{
+    color: black;
+    margin: 2vw;
+}
+.data h4{
+    text-align: center;
+    color: orangered;
+}

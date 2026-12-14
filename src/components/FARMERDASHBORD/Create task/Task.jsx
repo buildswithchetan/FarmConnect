@@ -7,6 +7,7 @@ function Task(props){
 
     const [formdata,setformdata]=useState({
         
+        name : props.data.user.name,
         mobile :props.data.user.mobile,
         cropTypes:"",
         TaskType:"",

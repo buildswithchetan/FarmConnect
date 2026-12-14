@@ -3,6 +3,8 @@ import './matching.css'
 import { usemycontext } from "../../context api/Mycontext"
 import Matchdetails from "./matchdetails"
 function Matching(){
+
+    
  
     const [selectdData,setselectdData] = useState(null)
 
@@ -13,9 +15,17 @@ function Matching(){
 
         return provider ?JSON.parse(provider):[]
     })
+const fnewdata = JSON.parse(localStorage.getItem("newdata"))
+console.log(fnewdata)
+    const newptask = ptask.filter((el)=>{
+
+        return el.date === fnewdata.requireDate && el.equipment === fnewdata.equipment
 
 
+    })
+    console.log(newptask)
 
+console.log(ptask)
    
     
     
@@ -58,8 +68,12 @@ function Matching(){
             
             
             <h3>Available Equipment Result</h3>
+
+            {newptask.length > 0 ?
+
             <div className="eq">
-                {ptask.map((el,index)=>{
+                {newptask.map((el,index)=>{
+                    console.log(el)
                     return <div className="e-contain" id={index}>
 
                         <h1>{el.equipment}- <span>{el.brand}</span></h1>
@@ -67,6 +81,7 @@ function Matching(){
                         <p>Mobile : {el.mobile}</p>
                         <p> location : {el.location}</p>
                         <p>capicity : 5 acreDay</p>
+                        <p>Date :{el.date}</p>
                         <p>Rent <span>{el.charges}</span></p>
                         <div className="available">Available</div>
                         <button onClick={()=>{
@@ -85,6 +100,10 @@ function Matching(){
                 
 
             </div>
+            :
+            <h3 className="nodata">No data available that time </h3>
+
+        }
     
 
         </div>
